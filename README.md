@@ -2,7 +2,7 @@
 
 TechnologyDig is a tech-media, edtech, and software company building around one simple idea: important technology should be easier to follow, easier to understand, and easier to use.
 
-Our first public product is **TechDig**, a free technology digest for readers who want the useful parts without spending the whole day chasing scattered updates. The name is intentional: we dig through deep tech news, ideas, and concepts, then bring the important pieces up where more people can use them.
+Our first public product is **TechDig**, a free technology digest for readers who want the useful parts without spending the whole day chasing scattered updates. The name is intentional: we dig through deep tech news, ideas, and concepts, then bring the important pieces up where more people can use them. Also, it's a "clever" shorthand (or contraction) of "Technology Digest" 😉
 
 ## What we publish
 
@@ -24,5 +24,5 @@ The company sits at the intersection of:
 ## Links
 
 - Website: https://technologydig.com
-- Academy: https://technologydig.com/academy
+- Academy: https://academy.technologydig.com
 - Contact: admin@technologydig.com
